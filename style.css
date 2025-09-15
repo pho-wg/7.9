@@ -1,0 +1,83 @@
+.head{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff;
+}
+.head .intro{
+    gap: 10px;
+    color: black;
+    margin-bottom: 2px;
+}
+
+.menu{
+    background: gray;
+    padding: 10px;
+    display: flex;
+    color: black;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 10px;
+}
+.menu a{
+    background: #eaf5ff;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    border: 1px solid gray;
+    border-radius: 10px 10px 0 0;
+    height: 100%;
+    width: 50px;
+    font-size: 16px;
+}
+.menu a:hover{
+    color: rgb(255, 251, 251);
+}
+.menu a.active{
+    background: white;
+    border-bottom: 1px solid white;
+}
+
+.main{
+    display: flex;
+}
+.left{
+    display: grid;
+    margin: 10px;
+}
+.left img{
+    margin-bottom: 10px;
+}
+.center .info-item{
+    margin: 10px;
+    display: flex;
+    margin-bottom: 8px;
+}
+.center .info-item .label{
+    width: 150px;
+}
+.center .info-item .value{
+    flex: 1;
+    font-weight: bold;
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    width: 100%;
+    margin-top: 10px;
+    border: 1px solid black;
+}
+.footer .box{
+    height: 50px;
+    border: 1px solid #fff;
+}
+.blue{background: blue;}
+.red{background: red;}
+.pink{background: pink;}
+.yellow{background: yellow;}
+.green{background: green;}
+.gray{background: gray;}
+.sky{background: deepskyblue;}
+.lightgray{background: lightgray;}
+.orange{background: orange;}
